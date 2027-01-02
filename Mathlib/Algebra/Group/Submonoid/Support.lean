@@ -99,9 +99,9 @@ theorem _root_.isMulPointed_iff_mulSupport_eq_bot : M.IsMulPointed ↔ M.mulSupp
 
 end IsMulPointed
 
-/-- A submonoid `M` of a group `G` is spanning if `M` generates `G` as a subgroup. -/
+/-- A submonoid `M` of a group `G` is spanning if `M ∪ M⁻¹ = G`. -/
 @[to_additive
-/-- A submonoid `M` of a group `G` is spanning if `M` generates `G` as a subgroup. -/]
+/-- A submonoid `M` of a group `G` is spanning if `M ∪ -M = G`. -/]
 def IsMulSpanning := ∀ a : G, a ∈ M ∨ a⁻¹ ∈ M
 
 namespace IsMulSpanning
